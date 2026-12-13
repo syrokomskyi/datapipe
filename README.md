@@ -4,25 +4,25 @@
 ![Supported platforms](https://badgen.net/pub/flutter-platform/datapipe?style=for-the-badge)
 ![Supported SDKs](https://badgen.net/pub/dart-platform/datapipe?style=for-the-badge)
 
-![Cover - Data Pipe](https://raw.githubusercontent.com/signmotion/datapipe/master/images/cover.webp)
+![Cover - Data Pipe](https://raw.githubusercontent.com/syrokomskyi/datapipe/master/images/cover.webp)
 
 [![GitHub License](https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Pub Package](https://img.shields.io/pub/v/datapipe.svg?logo=dart&logoColor=00b9fc&color=blue&style=for-the-badge)](https://pub.dartlang.org/packages/datapipe)
-[![Code Size](https://img.shields.io/github/languages/code-size/signmotion/datapipe?logo=github&logoColor=white&style=for-the-badge)](https://github.com/signmotion/datapipe)
+[![Code Size](https://img.shields.io/github/languages/code-size/syrokomskyi/datapipe?logo=github&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/datapipe)
 [![Publisher](https://img.shields.io/pub/publisher/datapipe?style=for-the-badge)](https://pub.dev/publishers/syrokomskyi.com)
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/signmotion/datapipe/dart-ci.yml?logo=github-actions&logoColor=white&style=for-the-badge)](https://github.com/signmotion/datapipe/actions)
-[![Pull Requests](https://img.shields.io/github/issues-pr/signmotion/datapipe?logo=github&logoColor=white&style=for-the-badge)](https://github.com/signmotion/datapipe/pulls)
-[![Issues](https://img.shields.io/github/issues/signmotion/datapipe?logo=github&logoColor=white&style=for-the-badge)](https://github.com/signmotion/datapipe/issues)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/syrokomskyi/datapipe/dart-ci.yml?logo=github-actions&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/datapipe/actions)
+[![Pull Requests](https://img.shields.io/github/issues-pr/syrokomskyi/datapipe?logo=github&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/datapipe/pulls)
+[![Issues](https://img.shields.io/github/issues/syrokomskyi/datapipe?logo=github&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/datapipe/issues)
 [![Pub Score](https://img.shields.io/pub/points/datapipe?logo=dart&logoColor=00b9fc&style=for-the-badge)](https://pub.dev/packages/datapipe/score)
 
 Universal data pump. It converts data of any format into data of another format.
 Easy-to-use package. Clearly stolen from functional programming.
 Feel free to use it in your awesome project.
 
-[![CodeFactor](https://codefactor.io/repository/github/signmotion/datapipe/badge?style=for-the-badge)](https://codefactor.io/repository/github/signmotion/datapipe)
+[![CodeFactor](https://codefactor.io/repository/github/syrokomskyi/datapipe/badge?style=for-the-badge)](https://codefactor.io/repository/github/syrokomskyi/datapipe)
 
-Share some ❤️ and star repo to support the [Data Pipe](https://github.com/signmotion/datapipe).
+Share some ❤️ and star repo to support the [Data Pipe](https://github.com/syrokomskyi/datapipe).
 
 _If you write an article about **DataPipe** or any of [these](https://pub.dev/packages?q=publisher%3Asyrokomskyi.com&sort=updated) packages, let me know and I'll post the URL of the article in the **README**_ 🤝
 
@@ -459,7 +459,7 @@ Look at [changelog](https://pub.dev/packages/datapipe/changelog).
 
 ## 👋 Welcome
 
-If you encounter any problems, feel free to [open an issue](https://github.com/signmotion/datapipe/issues). If you feel the package is missing a feature, please [raise a ticket](https://github.com/signmotion/datapipe/issues) on Github and I'll look into it. Requests and suggestions are warmly welcome. Danke!
+If you encounter any problems, feel free to [open an issue](https://github.com/syrokomskyi/datapipe/issues). If you feel the package is missing a feature, please [raise a ticket](https://github.com/syrokomskyi/datapipe/issues) on Github and I'll look into it. Requests and suggestions are warmly welcome. Danke!
 
 Contributions are what make the open-source community such a great place to learn, create, take a new skills, and be inspired.
 
@@ -471,7 +471,7 @@ If this is your first contribution, I'll leave you with some of the best links I
 - [CodeTriangle](https://codetriage.com). Free community tools for contributing to Open Source projects.
 
 The package **DataPipe** is open-source, stable and well-tested. Development happens on
-[GitHub](https://github.com/signmotion/datapipe). Feel free to report issues
+[GitHub](https://github.com/syrokomskyi/datapipe). Feel free to report issues
 or create a pull-request there.
 
 General questions are best asked on
@@ -499,4 +499,4 @@ Ready [for 🪙](https://webduet.de "The Modern Planet-Scale Site for Your Ambit
 
 Created [with ❤️](https://syrokomskyi.com "Andrii Syrokomskyi")
 
-[![fresher](https://img.shields.io/badge/maintained%20using-fresher-darkgreen.svg?style=for-the-badge)](https://github.com/signmotion/fresher "Keeps Projects Up to Date")
+[![fresher](https://img.shields.io/badge/maintained%20using-fresher-darkgreen.svg?style=for-the-badge)](https://github.com/syrokomskyi/fresher "Keeps Projects Up to Date")
