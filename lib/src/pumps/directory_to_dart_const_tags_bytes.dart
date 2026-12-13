@@ -6,18 +6,15 @@ import 'package:path/path.dart' as p;
 import '../../datapipe.dart';
 import '../constants.dart';
 
-typedef _A = Directory;
-typedef _B = DartConstTagsBytes;
-
 /// Pumping files from [Directory] to [String]
 /// `const data = <(tags, bytes)>[...]` with header, footer and comments.
 /// See [DartConstTagsBytesOptions].
 class DirectoryToDartConstTagsBytePump
-    extends Pump<Pipe<_A, PipeOptions>, Pipe<_B, PipeOptions>> {
+    extends Pump<Pipe<Directory, PipeOptions>, Pipe<DartConstTagsBytes, PipeOptions>> {
   const DirectoryToDartConstTagsBytePump(super.a, super.b);
 
   @override
-  Pipe<_B, PipeOptions> run() {
+  Pipe<DartConstTagsBytes, PipeOptions> run() {
     final bo = b.options as DartConstTagsBytesOptions?;
     const defaultsOptions = DartConstTagsBytesOptions();
     final header = bo?.header ?? defaultsOptions.header;

@@ -2,18 +2,15 @@ import 'dart:io';
 
 import '../../datapipe.dart';
 
-typedef _A = File;
-typedef _B = DartConstListInt;
-
 /// Pumping [File] to [String]
 /// `const data = <int>[...]`.
 /// See [DartConstListIntOptions].
 class FileToDartConstListIntPump
-    extends Pump<Pipe<_A, PipeOptions>, Pipe<_B, PipeOptions>> {
+    extends Pump<Pipe<File, PipeOptions>, Pipe<DartConstListInt, PipeOptions>> {
   const FileToDartConstListIntPump(super.a, super.b);
 
   @override
-  Pipe<_B, PipeOptions> run() {
+  Pipe<DartConstListInt, PipeOptions> run() {
     final bytes = a.data.readAsBytesSync();
     final sbytes = bytes.join(',');
 

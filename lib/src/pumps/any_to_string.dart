@@ -1,13 +1,10 @@
 import '../../datapipe.dart';
 
-typedef _A = dynamic;
-typedef _B = String;
-
 /// Pumping any type to [String].
 class AnyToStringPump
-    extends Pump<Pipe<_A, PipeOptions>, Pipe<_B, PipeOptions>> {
+    extends Pump<Pipe<dynamic, PipeOptions>, Pipe<String, PipeOptions>> {
   const AnyToStringPump(super.a, super.b);
 
   @override
-  Pipe<_B, PipeOptions> run() => Pipe('$a', options: b.options);
+  Pipe<String, PipeOptions> run() => Pipe('$a', options: b.options);
 }
