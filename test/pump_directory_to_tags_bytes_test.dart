@@ -8,6 +8,7 @@ import 'package:test/test.dart';
 import 'helpers/utils.dart';
 
 void main() {
+  final testOutputPath = createTestOutputPath();
   final directory = Directory('./test/data/images');
 
   test('Directory to DartConstTagsBytes', () {

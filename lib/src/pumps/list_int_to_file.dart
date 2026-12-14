@@ -11,7 +11,7 @@ class ListIntToFilePump
   Pipe<File, PipeOptions> run() => Pipe(
         b.data
           ..createSync(recursive: true)
-          ..writeAsString('$a'),
+          ..writeAsBytesSync(a.data),
         options: b.options,
       );
 }

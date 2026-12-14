@@ -8,6 +8,7 @@ import 'package:test/test.dart';
 import 'helpers/utils.dart';
 
 void main() {
+  final testOutputPath = createTestOutputPath();
   final file = File('./test/data/images/bg_eye.webp');
 
   test('File to List<int>', () {
@@ -15,6 +16,13 @@ void main() {
     r.saveAsString('$testOutputPath/file_to_list_int.json');
 
     expect(r.data.length, 49904);
+  });
+
+  test('File to List<int> to File round trip', () {
+    final output = File('$testOutputPath/list_int_to_file_roundtrip.webp');
+    final r = file.o | <int>[].o | output.o;
+
+    expect(r.data.readAsBytesSync(), file.readAsBytesSync());
   });
 
   test('File to DartConstListInt', () {
