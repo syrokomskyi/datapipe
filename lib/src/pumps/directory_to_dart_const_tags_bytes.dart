@@ -9,8 +9,8 @@ import '../constants.dart';
 /// Pumping files from [Directory] to [String]
 /// `const data = <(tags, bytes)>[...]` with header, footer and comments.
 /// See [DartConstTagsBytesOptions].
-class DirectoryToDartConstTagsBytePump
-    extends Pump<Pipe<Directory, PipeOptions>, Pipe<DartConstTagsBytes, PipeOptions>> {
+class DirectoryToDartConstTagsBytePump extends Pump<
+    Pipe<Directory, PipeOptions>, Pipe<DartConstTagsBytes, PipeOptions>> {
   const DirectoryToDartConstTagsBytePump(super.a, super.b);
 
   @override
