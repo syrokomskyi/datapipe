@@ -1,31 +1,53 @@
 # Changelog
 
-All notable changes to the project `DataPipe` will be documented in this file.
-See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
+All notable changes to this project are documented here. Entries are grouped by type; repetitive documentation, CI, and dependency-only maintenance is summarized.
+
+## Unreleased
+
+## 1.0.0
+
+### Changed
+
+- Advanced the package to the 1.x stabilization baseline as part of the fleet-wide major version reset.
 
 ## 0.1.4
 
-- Provided a link to [webduet.de](https://webduet.de "The Modern Planet-Scale Site for Your Ambitions") into `README`.
-- Enhanced [Fresher's badge](https://github.com/signmotion/fresher).
+### Docs
+
+- Added the webduet.de link and refreshed the Fresher badge.
+
+### CI/Infra
+
 - Upgraded dependencies.
 
 ## 0.1.3
 
-- Changed the style for shields in `README`.
-- Added a link to [Awesome Flutter](https://github.com/Solido/awesome-flutter) in `example/README`.
-- Stabilized CI for tests.
-- Excluded some folders from the analysis.
-- Updated cover.
+### Docs
+
+- Updated shields, cover art, and the example README.
+
+### CI/Infra
+
+- Stabilized CI test execution and narrowed analysis exclusions.
 
 ## 0.1.2
 
-- Enhanced `README`: added an opening speech in Welcome section, What's New section, shorted sentences, added a link to [CodeTriangle](https://codetriage.com), added a quality code badge, replaced badges with supported platforms to <https://badgen.net/pub>, updated a curated list, provided emojis to some sections, etc.
+### Docs
+
+- Iterated on README presentation, badges, curated links, and contribution guidance.
+
+### CI/Infra
+
 - Upgraded dependencies.
 
 ## 0.1.1
 
-- Updated `README`.
+### Docs
+
+- Updated README.
 
 ## 0.1.0
+
+### Added
 
 - Initial release.
